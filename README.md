@@ -326,7 +326,7 @@ OpenWeatherMap 쪽은 도시 상세 위쪽의 현재 기온과 5일 예보, 대�
 | 항목        | 값                                     |
 | ----------- | -------------------------------------- |
 | GitHub 소스 | https://github.com/simonjiho/skala-vue |
-| 배포 URL    | _(배포 후 기입)_                       |
+| 배포 URL    | https://simonjiho.github.io/skala-vue/ |
 | 호스팅      | GitHub Pages                           |
 
 배포 순서:
