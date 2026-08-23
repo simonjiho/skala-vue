@@ -1,6 +1,5 @@
 <script setup>
 // ThemeToggler.vue — configStore 에 추가한 theme state 를 바꾸는 버튼.
-// 과제 ④ 요구사항 4번 "configStore 에 state·getter·action 을 추가한다".
 import { useConfigStore } from '@/stores/configStore'
 
 const configStore = useConfigStore()

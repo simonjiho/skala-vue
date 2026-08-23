@@ -289,15 +289,6 @@ OpenWeatherMap은 도시 상세 위쪽의 현재 기온과 5일 예보, 대기�
 | 호스팅      | GitHub Pages (Actions 빌드)            |
 
 `main` 에 푸시하면 `.github/workflows/deploy.yml` 이 lint → build → 배포까지 돌립니다.
-손으로 올릴 일은 없지만, 푸시하기 전에 로컬에서 결과를 먼저 봅니다.
-
-```bash
-npm run lint      # Error 0 확인
-npm run build     # dist/ 생성
-npm run preview   # 빌드 결과를 눈으로 확인
-```
-
-
 
 **API 키** — GitHub Pages 에는 환경 변수를 넣는 칸이 없어서 빌드하는 시점에 값이 있어야 합니다.
 저장소 secret 에 넣어 두고 Actions 가 빌드할 때만 꺼내 쓰도록 했습니다. 저장소와 커밋 이력에는

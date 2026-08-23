@@ -1,10 +1,8 @@
-/* configStore.js — 과제 ④ 필수 스토어 (환경 설정)
+/* configStore.js — 환경 설정 스토어
  * ---------------------------------------------------------------------------
- * Ch.7 Hands on 규격은 state 에 unit(초기값 celsius), getters 에 unitSymbol,
- * actions 에 toggleUnit 입니다.
- * 요구사항 4번 "configStore 에서 state, getter, action 을 추가한다" 로 여기에
- * theme 과 isDark, unitLabel, toggleTheme, setTheme, 온도 변환 함수들을
- * 얹었습니다. theme 은 localStorage 에 넣어 브라우저를 꺼도 유지됩니다.
+ * 기본은 state 의 unit(초기값 celsius), getters 의 unitSymbol, actions 의
+ * toggleUnit 입니다. 여기에 theme 과 isDark, unitLabel, toggleTheme, setTheme,
+ * 온도 변환 함수들을 얹었습니다. theme 은 localStorage 에 넣어 브라우저를 꺼도 유지됩니다.
  * 단위와 테마 둘 다 화면을 어떻게 볼지 정하는 값이라 스토어를 따로 만들지
  * 않았습니다.
  */

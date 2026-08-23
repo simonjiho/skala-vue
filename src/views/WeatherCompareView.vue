@@ -1,5 +1,5 @@
 <script setup>
-/*  WeatherCompareView.vue — 과제 ③ 요구사항 6 "본인의 추가 view" ①
+/*  WeatherCompareView.vue — 여섯 도시 비교
  *
  *  apple.com 의 "Mac 비교하기" 페이지 구조를 참고해, 여섯 도시를 같은 항목으로
  *  늘어놓고 보는 화면입니다. climateStore 가 통계를 캐시해 두기 때문에 상세

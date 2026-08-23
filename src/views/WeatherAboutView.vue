@@ -1,6 +1,5 @@
 <script setup>
-/*  WeatherAboutView.vue — 과제 ④ 요구사항 5번
- *    "적당한 내용 작성 및 메인 대시보드로 돌아가기 작성"
+/*  WeatherAboutView.vue — 서비스 소개
  *
  *  화면 구성은 apple.com 소개 페이지를 참고했습니다. 내용은 데이터를 어디서
  *  받아 왔고 그 값이 어디까지 맞는지에 무게를 뒀습니다.
@@ -206,7 +205,7 @@ const dataSources = [
     </section>
   </RevealSection>
 
-  <!-- 돌아가기 (요구사항 5) -->
+  <!-- 메인으로 돌아가기 -->
   <section class="section section--alt t-center">
     <div class="wrap--narrow">
       <h2 class="t-title">소개는 여기까지입니다.</h2>

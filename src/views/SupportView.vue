@@ -1,5 +1,5 @@
 <script setup>
-/*  SupportView.vue — 과제 ④ 요구사항 6 "본인의 추가 view" ②
+/*  SupportView.vue — 고객 지원 페이지
  *
  *  apple.com 고객 지원 페이지의 뼈대(검색 · 제품 타일 · 주제별 문서 · 인기 주제 · 문의하기)에
  *  이 과정의 Hands on 과제 ①~⑧ 을 얹었습니다.

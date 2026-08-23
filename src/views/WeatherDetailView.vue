@@ -1,9 +1,7 @@
 <script setup>
-/*  WeatherDetailView.vue — 과제 ③ 요구사항 4번
+/*  WeatherDetailView.vue — 도시 하나의 상세 화면
  *
- *  요구사항 4 : "Router 동적 경로 매칭에 해당되는 도시ID(cityId)를 기반으로
- *  Mount 시점에 도시 객체를 선택한다". route.params.cityId 로 도시를 찾고,
- *  데이터는 onMounted 에서 부릅니다. 돔은 이미 그려져 있고 데이터만 비어 있어서입니다.
+ *  route.params.cityId 로 도시를 찾고, 데이터는 onMounted 에서 부릅니다. 돔은 이미 그려져 있고 데이터만 비어 있어서입니다.
  *  화면 순서는 apple.com 제품 페이지를 따랐습니다.
  *
  *  ⚠️ 여기서 한 번 막혔던 부분
@@ -186,7 +184,7 @@ function toggleFavorite() {
   })
 }
 
-// Mount 시점에 데이터 선택 (요구사항 4)
+// Mount 시점에 데이터 선택
 onMounted(() => {
   loadCity(route.params.cityId)
 })

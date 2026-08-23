@@ -1,8 +1,7 @@
 <script setup>
 /* App.vue — 전체 레이아웃
  * ---------------------------------------------------------------------------
- * 과제 ③ 요구사항 2번: Navigation Bar(RouterLink) + 메인 콘텐츠 영역(RouterView)
- * 화면이 바뀔 때 갈아 끼워지는 것은
+ * 상단 내비와 푸터는 고정이고, 화면이 바뀔 때 갈아 끼워지는 것은
  * 가운데 RouterView 뿐입니다.
  */
 import { watchEffect } from 'vue'

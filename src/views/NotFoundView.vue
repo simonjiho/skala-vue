@@ -1,5 +1,5 @@
 <script setup>
-/*  NotFoundView.vue — 과제 ④ 요구사항 1번의 Catch-all Route 목적지
+/*  NotFoundView.vue — Catch-all Route 목적지
  *
  *  router/index.js 의 '/:pathMatch(.*)*' 에 걸린 주소가 전부 여기로 옵니다.
  *  요청한 주소를 그대로 찍어 주고, 갈 만한 곳을 링크로 깔아 뒀습니다.

@@ -1,5 +1,5 @@
 <script setup>
-/*  QnaView.vue — 과제 ④ 요구사항 6 "본인의 추가 view" ③
+/*  QnaView.vue — Q&A 노트
  *
  *  수업에서 궁금했던 것을 모아 두는 노트입니다. 질문 하나에 받은 답변(answer)과
  *  그걸 듣고 이해한 것(myNote)을 위아래로 둡니다.

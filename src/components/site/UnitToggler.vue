@@ -1,7 +1,7 @@
 <script setup>
 /* ----------------------------------------------------------------------------
- *  UnitToggler.vue — 과제 ④ 요구사항 1·2. 단위를 바꾸는 UI 를 만들어
- *  Navigation Bar 옆(GlobalNav.vue)에 두었습니다.
+ *  UnitToggler.vue — 온도 단위(℃/℉)를 바꾸는 버튼.
+ *  상단 내비(GlobalNav.vue) 오른쪽에 둡니다.
  *
  *  버튼 두 개를 직접 만들면 지금 뭐가 켜져 있는지 표시하는 것부터
  *  role="radiogroup" 같은 접근성 처리까지 손으로 해야 해서 SelectButton 을 썼습니다.

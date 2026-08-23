@@ -1,9 +1,9 @@
 <script setup>
-/*  WeatherHomeView.vue — 과제 ③ 요구사항 3번 "WeatherParent 를 대체"
+/*  WeatherHomeView.vue — 홈 화면
  *
  *  WeatherParent 에서 가져온 뼈대는 searchQuery + filteredList, statusMessage + watchEffect,
  *  그리고 자식이 올린 이벤트를 부모가 받아 처리하는 부분입니다.
- *  요구사항 3번이 고치라고 한 곳은 상세보기 한 줄이라, window.alert() 를 router.push 로 바꿨습니다.
+ *  상세보기는 window.alert() 대신 router.push 로 화면을 넘깁니다.
  *  검색어는 쿼리 스트링(?search=)에 실어 둬서 검색한 상태 그대로 주소를 복사해 줄 수 있게 했습니다.
  */
 import { ref, computed, watch, watchEffect, onMounted } from 'vue'
