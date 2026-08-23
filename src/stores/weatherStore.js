@@ -65,7 +65,7 @@ export const useWeatherStore = defineStore('weather', () => {
 
   /**
    * 홈 대시보드용 — 여러 도시를 한 번에.
-   * 강의자료 표에 나온 axios.all / axios.spread 를 그대로 써봤습니다.
+   * axios.all / axios.spread 로 여섯 도시를 한 번에 부른다.
    * (하나가 실패해도 나머지는 살리려고 각 호출을 개별 catch 로 감쌌습니다)
    */
   async function loadAllCurrent(cityList, force = false) {

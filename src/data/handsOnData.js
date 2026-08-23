@@ -198,15 +198,11 @@ export const handsOn = [
     day: '4일차 · 8/21',
     icon: 'pi pi-th-large',
     summary: '외부 UI Library 를 하나 골라 적용한다.',
-    requirements: [
-      '외부 UI Library 를 하나 선정',
-      '3일차 과제에 자유롭게 적용',
-      '★ 예뻐서가 아니라 그 안의 기능 때문에 쓴다',
-    ],
+    requirements: ['외부 UI Library 를 하나 선정', '3일차 과제에 자유롭게 적용'],
     files: ['src/main.js', 'src/theme/skalaWeatherPreset.js'],
     library: {
       picked: 'PrimeVue 4.5.5',
-      why: '강의자료 비교표에서 방대한 컴포넌트 수와 강력한 커스텀 기능으로 소개된 라이브러리. 이 사이트는 그래프가 핵심이라 Chart 컴포넌트가 들어 있는 게 결정적이었다. 테마를 프리셋으로 통째로 갈아끼울 수 있어서 apple.com 색으로 맞추기도 쉬웠다.',
+      why: '방대한 컴포넌트 수와 강력한 커스텀 기능으로 알려진 라이브러리. 이 사이트는 그래프가 핵심이라 Chart 컴포넌트가 들어 있는 게 결정적이었다. 테마를 프리셋으로 통째로 갈아끼울 수 있어서 apple.com 색으로 맞추기도 쉬웠다.',
       components: [
         {
           name: 'Chart',
@@ -218,7 +214,7 @@ export const handsOn = [
           name: 'DatePicker',
           where: '5일 예보',
           reason:
-            '수업에서 교수님이 직접 드신 예다. 특정한 날짜의 날씨를 보고 싶다면 DatePicker. 최소/최대 날짜 제한이 props 하나로 끝난다.',
+            '특정한 날짜의 날씨를 보고 싶다면 DatePicker. 최소/최대 날짜 제한이 props 하나로 끝난다.',
         },
         {
           name: 'DataTable + Column',

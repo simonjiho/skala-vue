@@ -478,9 +478,7 @@ watch(
       <section id="landmarks" class="section section--dark anchor">
         <div class="wrap--wide">
           <h2 class="t-title t-on-dark detail__h2">이 도시의 얼굴.</h2>
-          <p class="t-body t-on-dark-2 detail__h2-sub">
-            전부 직접 그린 도형입니다. 배경 색은 이 페이지 히어로와 같은 색을 씁니다.
-          </p>
+          <p class="t-body t-on-dark-2 detail__h2-sub">AI가 생성한 코드 기반 도형입니다.</p>
 
           <div class="detail__gallery">
             <figure v-for="landmark in city.landmarks" :key="landmark.id" class="lcard">
