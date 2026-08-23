@@ -77,7 +77,7 @@ const router = createRouter({
   },
 })
 
-// Navigation Guard (3일차 §37) — 여기서는 권한 검사가 아니라 브라우저 탭 제목을 맞춥니다.
+// Navigation Guard. 여기서는 권한 검사가 아니라 브라우저 탭 제목을 맞춥니다.
 // ⚠️ 강의에서 배운 next() 콜백 방식은 vue-router 5 에서 경고가 뜹니다.
 //    "통과시킬 땐 아무것도 반환하지 않는다" 는 지금 방식으로 적었습니다.
 router.beforeEach((to) => {

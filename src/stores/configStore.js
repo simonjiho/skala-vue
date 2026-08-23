@@ -36,7 +36,7 @@ export const useConfigStore = defineStore('config', () => {
 
   function setTheme(next) {
     theme.value = next === 'dark' ? 'dark' : 'light'
-    // setTheme 이 끝나도 남아야 해서 localStorage 에 저장 (Ch.7 §8)
+    // setTheme 이 끝나도 남아야 해서 localStorage 에 저장
     localStorage.setItem(THEME_KEY, theme.value)
   }
 

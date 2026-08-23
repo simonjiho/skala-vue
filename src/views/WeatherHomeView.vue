@@ -5,7 +5,7 @@
  *  그리고 자식이 올린 이벤트를 부모가 받아 처리하는 부분입니다.
  *  요구사항 3번이 고치라고 한 곳은 상세보기 한 줄이라, window.alert() 를 router.push 로 바꿨습니다.
  *  검색어는 쿼리 스트링(?search=)에 실어 둬서 검색한 상태 그대로 주소를 복사해 줄 수 있게 했습니다.
- *  교수님이 동적 경로보다 쿼리 스트링을 선호한다고 하신 게 Ch.6 §35 입니다.
+ *  교수님도 동적 경로보다 쿼리 스트링을 선호한다고 하셨습니다.
  */
 import { ref, computed, watch, watchEffect, onMounted } from 'vue'
 import { useRouter, useRoute } from 'vue-router'

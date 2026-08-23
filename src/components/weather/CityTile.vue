@@ -6,7 +6,7 @@
  *
  *  과제 ③ 요구사항 3번: 상세보기에서 window.alert() 를 띄우지 않고 부모에게
  *  이벤트만 올려보냅니다(emit). 실제 화면 이동(router.push)은 부모인 View 가
- *  합니다. (3일차 §13)
+ *  합니다.
  * -------------------------------------------------------------------------- */
 import { computed } from 'vue'
 import LandmarkArt from './LandmarkArt.vue'

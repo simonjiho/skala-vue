@@ -3,7 +3,7 @@
  * 홈에서 6개 도시를 부르고, 상세로 들어가면 같은 도시를 또 부릅니다. 뒤로 갔다
  * 다시 들어와도 마찬가지라 무료 요금제 호출 한도가 금방 찼습니다. 그래서 한 번
  * 받아온 도시는 스토어에 남겨두고 다시 부르지 않게 했습니다.
- * 여기가 Ch.7 §5 의 actions 두 번째 역할(서버 비동기 API 통신)에 해당합니다.
+ * 스토어의 actions 가 맡는 서버 비동기 통신이 여기에 해당합니다.
  */
 import { ref, computed } from 'vue'
 import { defineStore } from 'pinia'
@@ -65,7 +65,7 @@ export const useWeatherStore = defineStore('weather', () => {
 
   /**
    * 홈 대시보드용 — 여러 도시를 한 번에.
-   * Ch.8 §18 표에 나온 axios.all / axios.spread 를 그대로 써봤습니다.
+   * 강의자료 표에 나온 axios.all / axios.spread 를 그대로 써봤습니다.
    * (하나가 실패해도 나머지는 살리려고 각 호출을 개별 catch 로 감쌌습니다)
    */
   async function loadAllCurrent(cityList, force = false) {

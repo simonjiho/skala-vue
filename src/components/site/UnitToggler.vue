@@ -22,7 +22,7 @@ const options = [
 ]
 
 // SelectButton 이 v-model 을 쓰므로 스토어 값과 이어 주는 computed 를 둔다.
-// state 를 직접 건드리지 않고 setUnit 액션을 거치게 했다 (Ch.7 §5)
+// state 를 직접 건드리지 않고 setUnit 액션을 거치게 했다
 const selected = computed({
   get: () => configStore.unit,
   set: (value) => configStore.setUnit(value),

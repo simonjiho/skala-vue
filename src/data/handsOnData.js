@@ -201,7 +201,7 @@ export const handsOn = [
     requirements: [
       '외부 UI Library 를 하나 선정',
       '3일차 과제에 자유롭게 적용',
-      '★ 예뻐서가 아니라 그 안의 기능 때문에 쓴다 (Ch.9 §23)',
+      '★ 예뻐서가 아니라 그 안의 기능 때문에 쓴다',
     ],
     files: ['src/main.js', 'src/theme/skalaWeatherPreset.js'],
     library: {

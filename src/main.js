@@ -1,5 +1,5 @@
 /* main.js — 애플리케이션 진입점
- * Ch.7 Pinia, Ch.6 Router, Ch.9 UI Library 를 여기서 app.use() 로 등록합니다.
+ * Pinia, Router, UI Library 를 여기서 app.use() 로 등록합니다.
  */
 import '@/assets/apple.css'
 import 'primeicons/primeicons.css'
